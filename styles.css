@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f3f6f3;
+  color: #25352b;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin-bottom: 6px;
+  color: #286342;
+}
+
+header p {
+  margin-top: 0;
+  color: #66736a;
+}
+
+.totals {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.total-box,
+.box {
+  padding: 16px;
+  border: 1px solid #dce5dd;
+  border-radius: 8px;
+  background: white;
+}
+
+.total-box {
+  flex: 1;
+}
+
+.total-box h2,
+.box h2 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+.total-box p {
+  margin-bottom: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.box {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 5px;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #cbd6cd;
+  border-radius: 5px;
+  background: white;
+  font: inherit;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row > div {
+  flex: 1;
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 5px;
+  background: #286342;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4f33;
+}
+
+#entries {
+  padding-left: 0;
+  list-style: none;
+}
+
+.entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #e6ebe6;
+}
+
+.entry-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.entry small {
+  color: #66736a;
+}
+
+.entry .income-amount {
+  color: #286342;
+}
+
+.entry .expense-amount {
+  color: #a6503d;
+}
+
+.delete-button {
+  margin: 0;
+  padding: 7px 10px;
+  background: #a6503d;
+  font-size: 13px;
+}
+
+.delete-button:hover {
+  background: #873c2d;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 14px;
+  }
+
+  .totals {
+    flex-direction: column;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}

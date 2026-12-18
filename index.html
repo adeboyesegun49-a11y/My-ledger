@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Ledger</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>My Ledger</h1>
+      <p>Keep track of money coming in and going out.</p>
+    </header>
+
+    <section class="totals" aria-label="Money totals">
+      <div class="total-box">
+        <h2>Balance</h2>
+        <p id="balance">₦0.00</p>
+      </div>
+      <div class="total-box">
+        <h2>Income</h2>
+        <p id="income">₦0.00</p>
+      </div>
+      <div class="total-box">
+        <h2>Expenses</h2>
+        <p id="expenses">₦0.00</p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Add an entry</h2>
+      <form id="ledger-form">
+        <label for="description">What was it for?</label>
+        <input id="description" type="text" placeholder="For example: lunch" required>
+
+        <div class="form-row">
+          <div>
+            <label for="amount">Amount (₦)</label>
+            <input id="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required>
+          </div>
+          <div>
+            <label for="type">Type</label>
+            <select id="type">
+              <option value="expense">Expense</option>
+              <option value="income">Income</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="date">Date</label>
+        <input id="date" type="date" required>
+        <button type="submit">Add to ledger</button>
+      </form>
+    </section>
+
+    <section class="box">
+      <h2>My entries</h2>
+      <p id="empty-message">Your entries will appear here.</p>
+      <ul id="entries"></ul>
+    </section>
+  </main>
+</body>
+</html>
